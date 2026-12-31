@@ -82,6 +82,34 @@
     font-size: 0.9rem;
     color: var(--sub);
   }
+  .article-link {
+    display: block;
+    margin: 16px 0 4px;
+    padding: 16px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--navy);
+    border-radius: 12px;
+    text-decoration: none;
+  }
+  .article-link .label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .article-link .title {
+    display: block;
+    margin: 4px 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--navy-dark);
+    line-height: 1.5;
+  }
+  .article-link .desc {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--sub);
+  }
 
   /* カテゴリ */
   .category { margin-top: 28px; }
@@ -212,6 +240,11 @@
 
 <main>
   <p class="intro">Xで紹介した「買ってよかったもの」をまとめています。</p>
+  <a class="article-link" href="desk-environment.html">
+    <span class="label">比較記事</span>
+    <span class="title">大学生のデスク環境まとめ｜一人暮らしの机周りを整える6アイテム比較</span>
+    <span class="desc">ノートPCスタンド・デスクライト・ケーブルホルダーなど、机周りの悩み別に価格と注意点を比較しました。</span>
+  </a>
   <div id="list"></div>
 </main>
 
